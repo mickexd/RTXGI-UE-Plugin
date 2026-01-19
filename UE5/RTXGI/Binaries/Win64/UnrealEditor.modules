@@ -1,0 +1,8 @@
+{
+	"BuildId": "19505902",
+	"Modules": 
+	{
+		"RTXGI": "UnrealEditor-RTXGI.dll",
+		"RTXGIEditor": "UnrealEditor-RTXGIEditor.dll"
+	}
+}
